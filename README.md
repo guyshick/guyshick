@@ -1,10 +1,6 @@
 <div align="center">
   
   <h1>Hi there, I'm Guy Shick</h1>
-  
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=23F709&center=true&vCenter=true&width=480&lines=3rd+Year+CS+Student;Software+Development+Enthusiast;Seeking+Student+Positions!" alt="Typing SVG" />
-  </a>
 
   <p>
      3rd-year Computer Science student at <b>Ben-Gurion University</b>.<br>
@@ -14,14 +10,8 @@
   </p>
 
   <p>
-    <a href="mailto:guyshick87@gmail.com">
-      <img src="https://img.shields.io/badge/Email-guyshick87%40gmail.com-d14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://www.linkedin.com/in/guyshick/">
-      <img src="https://img.shields.io/badge/LinkedIn-Guy%20Shick-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://wa.me/972509486861">
-      <img src="https://img.shields.io/badge/WhatsApp-%2B972--50--9486861-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+    <a href="https://www.linkedin.com/in/guy-shick">
+      <img src="https://img.shields.io/badge/LinkedIn-Guy%20Shick-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
   </p>
 
